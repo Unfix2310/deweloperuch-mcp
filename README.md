@@ -1,6 +1,6 @@
 # 🏠 deweloperuch-mcp - Polish New-Build Apartment Prices Made Simple
 
-[![Download deweloperuch-mcp](https://img.shields.io/badge/Download-deweloperuch--mcp-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Unfix2310/deweloperuch-mcp)
+[![Download deweloperuch-mcp](https://img.shields.io/badge/Download-deweloperuch--mcp-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Unfix2310/deweloperuch-mcp/releases)
 
 deweloperuch-mcp is a free helper application that brings Polish new-build apartment prices to your fingertips. It gathers developers' asking prices with their price history, actual recorded transaction prices (RCN), and official GUS and NBP statistics — all from the public data published on deweloperuch.pl — and makes that information easy to ask questions about. You can use it as an add-on for the Claude assistant (this is what the "MCP" part means: Model Context Protocol), or as a simple command-line tool that prints numbers for you. No programming knowledge is required to get it running on Windows.
 
@@ -22,7 +22,7 @@ Imagine you want to know how much a new apartment costs in a specific Polish cit
 
 Everything starts on the project page. Visit this link to download the application:
 
-**➡️ https://github.com/Unfix2310/deweloperuch-mcp**
+**➡️ https://github.com/Unfix2310/deweloperuch-mcp/releases**
 
 Here is what to do, step by step:
 
